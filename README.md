@@ -1,5 +1,5 @@
 # tmautils-rdap
-RDAP client for Internet measurement research. Part of the [tmautils](https://github.com/TODO) package family.
+RDAP client for Internet measurement research. Part of the [tmautils](https://github.com/sulyabtv/tmautils) package family.
 
 Installation:
 ```bash
